@@ -1,0 +1,5 @@
+name: notifyhub
+description: NotifyHub - bildirishnomalar xizmati (dizayn patternlar bo'yicha laboratoriya ishi)
+version: 1.0.0
+environment:
+  sdk: ^3.0.0
