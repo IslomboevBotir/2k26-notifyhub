@@ -1,0 +1,1 @@
+enum NotificationKind { alert, reminder, promo }
