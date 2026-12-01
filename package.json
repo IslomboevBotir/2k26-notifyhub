@@ -1,0 +1,17 @@
+{
+  "name": "notifyhub",
+  "version": "1.0.0",
+  "description": "NotifyHub — bildirishnomalar xizmati (Laboratoriya ishi #1, OOP design patterns)",
+  "main": "dist/NotifyHubRunner.js",
+  "private": true,
+  "scripts": {
+    "start": "ts-node src/NotifyHubRunner.ts",
+    "dev": "ts-node src/NotifyHubRunner.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
