@@ -1,0 +1,7 @@
+name: notifyhub
+description: NotifyHub — bildirishnomalarni tarqatish xizmati (Design Patterns, 1-laboratoriya ishi).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
