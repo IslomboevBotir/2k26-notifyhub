@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+outbox/
+.idea/
+.vscode/
+venv/
+.venv/
