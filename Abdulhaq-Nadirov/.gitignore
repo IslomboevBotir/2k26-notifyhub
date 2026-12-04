@@ -1,0 +1,4 @@
+node_modules/
+dist/
+outbox.txt
+.DS_Store
