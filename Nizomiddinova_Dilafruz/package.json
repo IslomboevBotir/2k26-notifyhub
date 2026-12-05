@@ -1,0 +1,31 @@
+
+{
+  "name": "notifyhub",
+  "version": "1.0.0",
+  "description": "Notification Management System using TypeScript and 8 Design Patterns",
+  "type": "module",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nizomiddinova/NotifyHub.git"
+  },
+  "keywords": [
+    "typescript",
+    "design-patterns",
+    "notification",
+    "notifyhub",
+    "oop"
+  ],
+  "author": "Dilafruz Nizomiddinova",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
