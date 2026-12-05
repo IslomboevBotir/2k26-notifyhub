@@ -1,0 +1,24 @@
+{
+  "name": "notifyhub-js",
+  "version": "1.0.0",
+  "description": "NotifyHub — OOP dizayn patternlari asosida qurilgan bildirishnomalar tarqatish xizmati (JavaScript / Node.js laboratoriya ishi)",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [
+    "oop",
+    "design-patterns",
+    "bridge",
+    "abstract-factory",
+    "decorator",
+    "adapter",
+    "singleton",
+    "composite",
+    "builder",
+    "prototype",
+    "facade"
+  ],
+  "license": "MIT"
+}
