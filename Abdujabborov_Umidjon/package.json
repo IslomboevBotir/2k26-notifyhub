@@ -1,0 +1,19 @@
+{
+  "name": "notifyhub",
+  "version": "1.0.0",
+  "description": "NotifyHub — Bildirishnomalar xizmati (Design Patterns: Bridge, Abstract Factory, Decorator, Adapter, Singleton + Composite, Builder, Prototype, Facade, Factory Method)",
+  "main": "src/index.tsx",
+  "scripts": {
+    "start": "tsx src/index.tsx",
+    "dev": "tsx watch src/index.tsx",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1"
+  }
+}
