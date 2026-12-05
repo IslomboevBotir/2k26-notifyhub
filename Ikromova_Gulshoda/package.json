@@ -1,0 +1,9 @@
+{
+    "name": "notifyhub",
+    "version": "1.0.0",
+    "description": "Notification service using design patterns",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js"
+    }
+}
