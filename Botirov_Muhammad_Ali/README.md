@@ -11,9 +11,11 @@ Java 17 or newer.
 From this folder:
 
 ```bash
-javac -encoding UTF-8 -d out $(find src -name "*.java")
+javac -encoding UTF-8 -d out -sourcepath src src/notifyhub/Main.java
 java -cp out notifyhub.Main
 ```
+
+On Windows, run `chcp 65001` in the same terminal first, so emoji and Cyrillic print correctly.
 
 ## Structure
 
