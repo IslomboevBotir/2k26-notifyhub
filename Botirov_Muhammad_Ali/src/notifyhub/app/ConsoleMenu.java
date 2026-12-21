@@ -106,7 +106,7 @@ public class ConsoleMenu {
         ask("Enter");
     }
 
-    // ponytail: ANSI clear. If a dumb terminal prints the codes, shell out to clear/cls.
+    // Clears the screen with ANSI escape codes (works in Windows Terminal, macOS and Linux terminals).
     private void clear() {
         System.out.print("\033[H\033[2J");
         System.out.flush();
